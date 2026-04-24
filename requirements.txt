@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-groq
+langchain-huggingface
+faiss-cpu
+youtube-transcript-api>=1.2.4
+youtube-search-python
+python-dotenv
+httpx<0.28.0
